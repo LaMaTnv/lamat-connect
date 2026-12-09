@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lamat Connect · De telefonische assistent voor restaurants</title>
+  <meta name="description" content="Lamat Connect neemt de telefoon op voor uw restaurant: reservaties, wijzigingen en vragen, dag en nacht, in het Nederlands, Frans en Engels.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a href="#top" class="brand" aria-label="Lamat Connect">
+      <img class="brand__mark" src="logo-mark.svg" alt="">
+      <span>Lamat Connect</span>
+    </a>
+    <nav class="nav__links" aria-label="Hoofdmenu">
+      <a href="#waarom" data-i18n="nav.why">Waarom</a>
+      <a href="#features" data-i18n="nav.features">Mogelijkheden</a>
+      <a href="#how" data-i18n="nav.how">Hoe het werkt</a>
+      <a href="#pricing" data-i18n="nav.pricing">Prijzen</a>
+      <a href="#faq" data-i18n="nav.faq">Vragen</a>
+      <a href="#voorbeeld" data-i18n="nav.example">Voorbeeld</a>
+    </nav>
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Taal / Langue / Language">
+        <button type="button" data-lang="nl" aria-pressed="true">NL</button>
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a href="#contact" class="btn btn--primary btn--sm" data-i18n="nav.cta">Demo</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero__copy">
+      <h1 data-i18n="hero.title">Elke oproep beantwoord.</h1>
+      <p class="hero__sub" data-i18n="hero.sub">De telefonische assistent voor uw restaurant. Reservaties, wijzigingen en vragen, dag en nacht.</p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary" data-i18n="hero.cta1">Plan een demo</a>
+        <a href="#pricing" class="btn btn--outline" data-i18n="hero.cta2">Bekijk prijzen</a>
+      </div>
+    </div>
+
+    <div class="hero__stage" aria-hidden="true">
+      <div class="notif">
+        <span class="notif__icon">L</span>
+        <div class="notif__body">
+          <div class="notif__top">
+            <strong>Lamat Connect</strong>
+            <span data-i18n="call.now">nu</span>
+          </div>
+          <p class="notif__title" data-i18n="call.ok">Nieuwe reservatie</p>
+          <p data-i18n="call.okDetail">Telefonisch geboekt · vrijdag 20:30 · 4 personen</p>
+        </div>
+      </div>
+
+      <div class="device">
+        <div class="device__screen">
+          <div class="device__island"></div>
+          <div class="call">
+            <p class="call__via"><span class="live"></span><span data-i18n="call.live">Lamat Connect neemt op</span></p>
+            <p class="call__name">+32 460 23 58 12</p>
+            <p class="call__timer">00:42</p>
+
+            <div class="wave">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+
+            <div class="captions">
+              <p class="cap"><span data-i18n="call.guest">Gast</span><span data-i18n="call.g1">Goedenavond, hebben jullie vrijdag nog plaats voor vier personen?</span></p>
+              <p class="cap cap--agent"><span>Lamat Connect</span><span data-i18n="call.l1">Zeker. Vrijdag heb ik nog een tafel om 19:00 of om 20:30. Wat past u het best?</span></p>
+              <p class="cap"><span data-i18n="call.guest">Gast</span><span data-i18n="call.g2">Halfnegen is perfect.</span></p>
+            </div>
+
+            <div class="controls">
+              <span class="ctl"><i><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4M4 4l16 16"/></svg></i><span data-i18n="call.mute">dempen</span></span>
+              <span class="ctl"><i><svg viewBox="0 0 24 24"><circle cx="6" cy="5" r="1.4"/><circle cx="12" cy="5" r="1.4"/><circle cx="18" cy="5" r="1.4"/><circle cx="6" cy="11" r="1.4"/><circle cx="12" cy="11" r="1.4"/><circle cx="18" cy="11" r="1.4"/><circle cx="6" cy="17" r="1.4"/><circle cx="12" cy="17" r="1.4"/><circle cx="18" cy="17" r="1.4"/><circle cx="12" cy="22" r="1.4"/></svg></i><span data-i18n="call.keypad">toetsen</span></span>
+              <span class="ctl"><i><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></i><span data-i18n="call.speaker">luidspreker</span></span>
+            </div>
+            <span class="end" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14.5c4.9-4.6 13.1-4.6 18 0l-2.3 2.6-3.6-1.4V13a9.6 9.6 0 0 0-6.2 0v2.7l-3.6 1.4z"/></svg></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlights">
+    <div class="container">
+      <h2 class="highlights__title" data-i18n="hl.title">Altijd bereikbaar.<br><span>Ook 's nachts en op feestdagen.</span></h2>
+      <ul class="stats">
+        <li><strong>24/7</strong><span data-i18n="hl.1">bereikbaar, ook op uw sluitingsdag</span></li>
+        <li><strong>3</strong><span data-i18n="hl.2">talen: Nederlands, Frans en Engels</span></li>
+        <li><strong>1</strong><span data-i18n="hl.3">nummer, en dat blijft gewoon het uwe</span></li>
+        <li><strong>0</strong><span data-i18n="hl.4">gasten in de wachtrij</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--gray" id="voorbeeld">
+    <div class="container">
+      <div class="demo">
+        <div class="demo__top">
+          <div class="demo__copy">
+            <p class="demo__eyebrow" data-i18n="demo.eyebrow">Voorbeeldrestaurant</p>
+            <h2><a href="/de-plezanten-hof">Restaurant Gusto</a></h2>
+            <p data-i18n="demo.lead">Gastronomisch restaurant in Asse, in het Pajottenland. Bel dit nummer en vraag naar de openingsuren, het menu of een tafel.</p>
+            <p class="demo__address">Vondelstraat 35, 1730 Asse</p>
+          </div>
+          <div class="demo__call">
+            <a class="demo__number" href="tel:+32460235812">+32 460 23 58 12</a>
+            <a href="tel:+32460235812" class="btn btn--primary" data-i18n="demo.cta">Bel nu</a>
+          </div>
+        </div>
+        <nav class="demo__parts" aria-label="Restaurant Gusto">
+          <a href="/de-plezanten-hof" data-i18n="demo.menu">Menukaart</a>
+          <a href="/de-plezanten-hof#carte" data-i18n="demo.carte">À la carte</a>
+          <a href="/de-plezanten-hof#praktisch" data-i18n="demo.hours">Openingsuren</a>
+          <a href="/de-plezanten-hof#kerst" data-i18n="demo.xmas">Kerst</a>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="waarom">
+    <div class="container">
+      <header class="section__head">
+        <h2 data-i18n="why.title">Een oproep wordt een reservatie.</h2>
+      </header>
+      <ul class="why-list">
+        <li>
+          <h3 data-i18n="why.1t">Minder gemiste reservaties</h3>
+          <p data-i18n="why.1p">Er wordt opgenomen tijdens de service, ’s nachts en op sluitingsdagen.</p>
+        </li>
+        <li>
+          <h3 data-i18n="why.2t">Aandacht voor de zaal</h3>
+          <p data-i18n="why.2p">Minder telefoons onderbreken bediening en keuken.</p>
+        </li>
+        <li>
+          <h3 data-i18n="why.3t">Minder lege tafels</h3>
+          <p data-i18n="why.3p">Herinneringen en een wachtlijst vullen wat vrijkomt.</p>
+        </li>
+        <li>
+          <h3 data-i18n="why.4t">Meteen geholpen</h3>
+          <p data-i18n="why.4p">Reserveren, wijzigen of een vraag, in de taal van de gast.</p>
+        </li>
+        <li>
+          <h3 data-i18n="why.5t">Groepen blijven niet liggen</h3>
+          <p data-i18n="why.5p">Grote tafels en privéfeesten worden bijgehouden. Twijfel gaat naar uw team.</p>
+        </li>
+        <li>
+          <h3 data-i18n="why.6t">Pas bevestigd als het klopt</h3>
+          <p data-i18n="why.6p">Een reservatie telt als ze echt geboekt is. De stem past bij uw zaak.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--gray" id="features">
+    <div class="container">
+      <header class="section__head">
+        <h2 data-i18n="feat.title">Alles wat uw gastvrouw aan de telefoon doet.</h2>
+        <p data-i18n="feat.sub">Zonder wachtmuziek, zonder gemiste oproepen, zonder briefjes naast de kassa.</p>
+      </header>
+
+      <div class="bento">
+        <article class="tile tile--wide">
+          <div class="tile__text">
+            <p class="tile__eyebrow" data-i18n="feat.1e">Reservaties</p>
+            <h3 data-i18n="feat.1t">Biedt alleen tafels aan die echt vrij zijn.</h3>
+            <p data-i18n="feat.1p">Lamat Connect kijkt tijdens het gesprek live in uw reservatieboek. Geen dubbele boekingen, geen beloftes die u niet kunt waarmaken.</p>
+          </div>
+          <div class="slots" aria-hidden="true">
+            <p class="slots__day" data-i18n="slot.day">Vrijdag · 4 personen</p>
+            <ul>
+              <li class="is-full"><span>18:30</span><em data-i18n="slot.full">Volzet</em></li>
+              <li><span>19:00</span><em data-i18n="slot.free">Vrij</em></li>
+              <li class="is-full"><span>19:30</span><em data-i18n="slot.full">Volzet</em></li>
+              <li class="is-picked"><span>20:30</span><em data-i18n="slot.booked">Geboekt</em></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tile">
+          <span class="tile__icon"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span>
+          <h3 data-i18n="feat.2t">Wijzigen en annuleren</h3>
+          <p data-i18n="feat.2p">Gasten verplaatsen of annuleren zelf hun tafel. De juiste reservatie wordt opgezocht en bevestigd.</p>
+        </article>
+
+        <article class="tile">
+          <span class="tile__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.4v.3M12 16.5v.2"/></svg></span>
+          <h3 data-i18n="feat.3t">Vragen beantwoorden</h3>
+          <p data-i18n="feat.3p">Openingsuren, menu, allergenen, parking, groepsmenu's. Altijd het juiste antwoord.</p>
+        </article>
+
+        <article class="tile">
+          <span class="tile__icon"><svg viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+          <h3 data-i18n="feat.4t">Meerdere gesprekken tegelijk</h3>
+          <p data-i18n="feat.4p">Zaterdagavond bellen er drie mensen tegelijk. Niemand hoort een bezettoon.</p>
+        </article>
+
+        <article class="tile">
+          <span class="tile__icon"><svg viewBox="0 0 24 24"><path d="M12 3a3.5 3.5 0 0 1 3.5 3.5v5a3.5 3.5 0 0 1-7 0v-5A3.5 3.5 0 0 1 12 3z"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+          <h3 data-i18n="feat.5t">Een stem die bij u past</h3>
+          <p data-i18n="feat.5p">Kies uit natuurlijke stemmen of laat een eigen stem maken voor uw zaak.</p>
+        </article>
+
+        <article class="tile tile--dark tile--wide">
+          <div class="tile__text">
+            <p class="tile__eyebrow" data-i18n="feat.6e">Overzicht</p>
+            <h3 data-i18n="feat.6t">U weet precies wie belde, wanneer en waarom.</h3>
+            <p data-i18n="feat.6p">Een helder maandoverzicht met het aantal gesprekken, geslaagde reservaties en de drukste momenten.</p>
+          </div>
+          <div class="chart" aria-hidden="true">
+            <span style="--h:38%"></span>
+            <span style="--h:52%"></span>
+            <span style="--h:44%"></span>
+            <span style="--h:61%"></span>
+            <span style="--h:88%"></span>
+            <span style="--h:100%"></span>
+            <span style="--h:70%"></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="container">
+      <header class="section__head">
+        <h2 data-i18n="how.title">Live zonder dat u iets moet installeren.</h2>
+      </header>
+      <ol class="steps">
+        <li>
+          <p class="steps__num">01</p>
+          <h3 data-i18n="how.s1t">Wij leren uw zaak kennen</h3>
+          <p data-i18n="how.s1p">Openingsuren, tafels, menu en uitzonderingen. We stellen alles samen met u in.</p>
+        </li>
+        <li>
+          <p class="steps__num">02</p>
+          <h3 data-i18n="how.s2t">Uw gasten bellen zoals altijd</h3>
+          <p data-i18n="how.s2p">U behoudt uw nummer of krijgt een nieuw. Lamat Connect neemt op in de taal van de beller.</p>
+        </li>
+        <li>
+          <p class="steps__num">03</p>
+          <h3 data-i18n="how.s3t">De reservatie staat er gewoon</h3>
+          <p data-i18n="how.s3p">Elke boeking, wijziging of annulatie staat meteen in uw reservatieboek.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--gray" id="pricing">
+    <div class="container">
+      <header class="section__head section__head--center">
+        <h2 data-i18n="price.title">Kies uw formule.</h2>
+        <p data-i18n="price.lead">Maandelijks opzegbaar, of jaarlijks met twee maanden gratis.</p>
+        <div class="segmented" role="group" aria-label="Facturatie">
+          <button type="button" class="is-active" data-billing="monthly" data-i18n="price.monthly">Maandelijks</button>
+          <button type="button" data-billing="yearly" data-i18n="price.yearly">Jaarlijks · 2 maanden gratis</button>
+        </div>
+      </header>
+
+      <div class="plans">
+        <article class="plan">
+          <p class="plan__flag">&nbsp;</p>
+          <h3 class="plan__name" data-i18n="plan.b.name">Brons</h3>
+          <p class="plan__tag" data-i18n="plan.b.tag">Voor de zaak die af en toe gebeld wordt.</p>
+          <p class="plan__amount" data-monthly="189">€189</p>
+          <p class="plan__per" data-i18n="price.per">per maand</p>
+          <p class="plan__billing" data-plan-setup="paid"></p>
+          <a href="#contact" class="btn btn--primary" data-i18n="plan.cta">Kies deze formule</a>
+          <ul class="plan__list">
+            <li data-i18n="plan.b.f1">Geen belminuten inbegrepen</li>
+            <li data-i18n="plan.b.f2">€0,30 per belminuut</li>
+            <li data-i18n="plan.b.f3">1 gesprek tegelijk</li>
+            <li data-i18n="plan.b.f4">Reservaties, wijzigingen en vragen</li>
+            <li data-i18n="plan.b.f5">Standaardstem in 3 talen</li>
+            <li data-i18n="plan.b.f6">Ondersteuning per e-mail</li>
+          </ul>
+        </article>
+
+        <article class="plan plan--featured">
+          <p class="plan__flag" data-i18n="plan.popular">Meest gekozen</p>
+          <h3 class="plan__name" data-i18n="plan.s.name">Zilver</h3>
+          <p class="plan__tag" data-i18n="plan.s.tag">Voor de drukke zaak met vaste gasten.</p>
+          <p class="plan__amount" data-monthly="289">€289</p>
+          <p class="plan__per" data-i18n="price.per">per maand</p>
+          <p class="plan__billing" data-plan-setup="paid"></p>
+          <a href="#contact" class="btn btn--primary" data-i18n="plan.cta">Kies deze formule</a>
+          <ul class="plan__list">
+            <li data-i18n="plan.s.f1">500 belminuten inbegrepen</li>
+            <li data-i18n="plan.s.f2">€0,25 per extra minuut</li>
+            <li data-i18n="plan.s.f3">2 gesprekken tegelijk</li>
+            <li data-i18n="plan.s.f4">Keuze uit meerdere stemmen</li>
+            <li data-i18n="plan.s.f5">Belhistoriek: wie belde en wanneer</li>
+            <li data-i18n="plan.s.f6">Maandelijks overzicht</li>
+          </ul>
+        </article>
+
+        <article class="plan">
+          <p class="plan__flag">&nbsp;</p>
+          <h3 class="plan__name" data-i18n="plan.g.name">Goud</h3>
+          <p class="plan__tag" data-i18n="plan.g.tag">Voor grote zaken en groepen.</p>
+          <p class="plan__amount" data-monthly="489">€489</p>
+          <p class="plan__per" data-i18n="price.per">per maand</p>
+          <p class="plan__billing" data-plan-setup="free"></p>
+          <a href="#contact" class="btn btn--primary" data-i18n="plan.cta">Kies deze formule</a>
+          <ul class="plan__list">
+            <li data-i18n="plan.g.f1">1.500 belminuten inbegrepen</li>
+            <li data-i18n="plan.g.f2">€0,20 per extra minuut</li>
+            <li data-i18n="plan.g.f3">5 gesprekken tegelijk, tot 10 op aanvraag</li>
+            <li data-i18n="plan.g.f4">Eigen stem voor uw zaak</li>
+            <li data-i18n="plan.g.f5">Uitgebreide statistieken en slaagkans</li>
+            <li data-i18n="plan.g.f6">Prioritaire ondersteuning</li>
+          </ul>
+        </article>
+      </div>
+      <p class="fineprint" data-i18n="price.vat">Alle prijzen zijn exclusief btw.</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container container--narrow">
+      <header class="section__head section__head--center">
+        <h2 data-i18n="faq.title">Veelgestelde vragen.</h2>
+      </header>
+      <div class="faq">
+        <details>
+          <summary data-i18n="faq.q1">Merkt de gast dat hij met een assistent spreekt?</summary>
+          <p data-i18n="faq.a1">Lamat Connect spreekt natuurlijk en vlot. Wij raden aan om open te zijn: de assistent stelt zich voor als de reservatielijn van uw restaurant. De meeste gasten waarderen vooral dat er meteen wordt opgenomen.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q2">Werkt het met mijn reservatiesysteem?</summary>
+          <p data-i18n="faq.a2">We koppelen met de meest gebruikte reservatiesystemen en agenda's. Werkt u nog op papier? Dan krijgt u van ons een eenvoudig online reservatieboek.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q3">Wat gebeurt er als ik over mijn belminuten ga?</summary>
+          <p data-i18n="faq.a3">Er valt niets uit. Extra minuten worden aan het tarief van uw formule op de volgende factuur gezet. Belt u structureel meer, dan stellen we gerust een andere formule voor.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q4">Kan een gast nog met iemand van het team spreken?</summary>
+          <p data-i18n="faq.a4">Ja. Voor vragen die de assistent niet kan beantwoorden, laat de gast een bericht na of verbinden we door naar een nummer dat u kiest.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q5">Hoe snel ben ik live?</summary>
+          <p data-i18n="faq.a5">Na een kort gesprek over uw zaak stellen wij alles in. U test zelf eerst, en pas als alles klopt schakelen we uw lijn door.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q6">Kan ik opzeggen?</summary>
+          <p data-i18n="faq.a6">Een maandabonnement is maandelijks opzegbaar. Een jaarabonnement loopt twaalf maanden en u betaalt er maar tien.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--gray" id="contact">
+    <div class="container">
+      <div class="contact">
+        <div class="contact__copy">
+          <h2 data-i18n="contact.title">Hoor zelf hoe uw restaurant klinkt aan de lijn.</h2>
+          <p data-i18n="contact.lead">Laat uw gegevens achter. We bellen u terug met een demo op naam van uw eigen zaak.</p>
+        </div>
+        <form class="form" id="contact-form">
+          <label>
+            <span data-i18n="form.name">Uw naam</span>
+            <input name="name" required autocomplete="name">
+          </label>
+          <label>
+            <span data-i18n="form.resto">Restaurant</span>
+            <input name="restaurant" required autocomplete="organization">
+          </label>
+          <label>
+            <span data-i18n="form.email">E-mail</span>
+            <input name="email" type="email" required autocomplete="email">
+          </label>
+          <label>
+            <span data-i18n="form.phone">Telefoon</span>
+            <input name="phone" type="tel" autocomplete="tel">
+          </label>
+          <label class="form__full">
+            <span data-i18n="form.msg">Bericht (optioneel)</span>
+            <textarea name="message" rows="3"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary form__full" data-i18n="form.send">Vraag een demo aan</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p data-i18n="footer.tag">Lamat Connect is de telefonische assistent voor restaurants.</p>
+    <div class="footer__row">
+      <p>Copyright © <span id="year"></span> Lamat. <span data-i18n="footer.rights">Alle rechten voorbehouden.</span></p>
+      <a href="mailto:hallo@lamatconnect.be">hallo@lamatconnect.be</a>
+    </div>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
